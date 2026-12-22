@@ -2,7 +2,9 @@
 import { useState, useEffect } from 'react';
 
 // ============ حط روابطك هنا ============
-const TEACHER_IMG = '';     // صورة المستر: '/haitham.jpg' (من فولدر public) أو رابط مباشر للصورة
+const TEACHER_IMG = '/IMG_20261222_050021_0936.jpg';
+
+
 const DEMO_VIDEO_URL = '';  // رابط يوتيوب لحصة الشهر الأول: 'https://youtu.be/XXXXXXXXXXX'
 // ========================================
 
